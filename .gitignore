@@ -1,0 +1,28 @@
+# Documentación interna de planificación (no se publica)
+/PLAN-COMPLETO.md
+/0[0-9]-*.md
+
+# .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+TestResults/
+artifacts/
+publish/
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+*.pfx
+*.key
+
+# Bases de datos locales
+*.mdf
+*.ldf
+*.bak
